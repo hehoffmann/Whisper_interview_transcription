@@ -1,7 +1,7 @@
 git+https://github.com/huggingface/transformers
 git+https://github.com/pyannote/pyannote-audio
 git+https://github.com/openai/whisper.git
-gradio==3.12
+gradio==6.16.0
 ffmpeg-python
 pandas==1.5.0
 pytube==12.1.0
@@ -10,7 +10,7 @@ sentencepiece
 tokenizers
 torch
 torchaudio
-tqdm==4.64.1
+tqdm==4.66.3
 EasyNMT==2.0.2   
 nltk
 transformers
